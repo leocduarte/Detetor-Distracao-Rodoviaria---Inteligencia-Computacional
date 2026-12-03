@@ -3,6 +3,7 @@
 Trabalho prático da Meta III: classificação de imagens de condutores com transfer learning.
 
 **Autores:** Leonardo Duarte e Afonso Frade
+
 **Aplicação web:** [https://detetor-distracao-rodoviaria---inteligencia-computacional.streamlit.app](https://detetor-distracao-rodoviaria---inteligencia-computacional.streamlit.app)
 
 ## Modelo
