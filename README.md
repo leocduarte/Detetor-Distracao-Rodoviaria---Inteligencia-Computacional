@@ -1,0 +1,27 @@
+# Deteção de condutor distraído — Inteligência Computacional 2026/27 (ISEC)
+
+Trabalho prático da Meta III: classificação de imagens de condutores com transfer learning.
+
+**Autores:** Leonardo Duarte e Afonso Frade
+**Aplicação web:** https://LINK-DA-APP.streamlit.app  ← preencher depois do deploy
+
+## Modelo
+- Base: MobileNetV2 pré-treinada no ImageNet (Keras Applications), com fine-tuning dos últimos blocos e data augmentation.
+- Rede de topo otimizada com PSO, GWO e Random Search: Dense(109, ReLU) → Dropout(0,22) → Dense(10, softmax).
+- Dataset: State Farm Distracted Driver Detection (Kaggle), 10 classes, divisão por condutor.
+- Teste (4 condutores nunca vistos): accuracy de 75,9% (10 classes); F1 macro de 0,711 (7 categorias, juntando as 4 classes do telemóvel).
+- Estado "Incerto": quando a confiança fica abaixo de 0,90 (limiar escolhido na validação).
+
+## Ficheiros
+- `app.py` — aplicação Streamlit
+- `modelo_final.keras` — modelo treinado (inclui o pré-processamento)
+- `classes.json` — nomes das classes, agrupamento em 7 categorias e limiar de incerteza
+- `exemplos/` — imagens de teste (`teste_cX` = classe real X; `novo_X` = sem etiqueta)
+
+## Executar localmente
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## Limitações
+O modelo foi treinado com imagens tiradas do lado do passageiro, com o condutor de perfil.
+Imagens com outro ângulo, por exemplo de uma webcam de frente, não são fiáveis.

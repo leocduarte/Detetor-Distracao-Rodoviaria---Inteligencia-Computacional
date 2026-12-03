@@ -1,0 +1,51 @@
+{
+  "codigos_10": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9"
+  ],
+  "nomes_10": [
+    "Condução normal",
+    "Mensagens (dir.)",
+    "Telemóvel (dir.)",
+    "Mensagens (esq.)",
+    "Telemóvel (esq.)",
+    "Rádio",
+    "Beber",
+    "Virar para trás",
+    "Cabelo/maquilhagem",
+    "Falar c/ passageiro"
+  ],
+  "mapa_7": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "nomes_7": [
+    "Condução normal",
+    "Telemóvel",
+    "Rádio",
+    "Beber",
+    "Virar para trás",
+    "Cabelo/maquilhagem",
+    "Falar c/ passageiro"
+  ],
+  "tamanho_imagem": 224,
+  "base": "MobileNetV2 (ImageNet) + fine-tuning",
+  "nota": "Entrada: imagem RGB 224x224 com valores 0-255. O pré-processamento está dentro do modelo.",
+  "limiar_incerteza": 0.9
+}
