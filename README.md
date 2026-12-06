@@ -1,4 +1,4 @@
-# Detetor Distração Rodoviária — Inteligência Computacional 2026/27 (ISEC)
+# Detetor Distração Rodoviária - Inteligência Computacional 2026/27 (ISEC)
 
 Trabalho prático da Meta III: classificação de imagens de condutores com transfer learning.
 
@@ -17,7 +17,9 @@ Trabalho prático da Meta III: classificação de imagens de condutores com tran
 - `app.py` — aplicação Streamlit
 - `modelo_final.keras` — modelo treinado (inclui o pré-processamento)
 - `classes.json` — nomes das classes, agrupamento em 7 categorias e limiar de incerteza
-- `exemplos/` — imagens de teste (`teste_cX` = classe real X; `novo_X` = sem etiqueta)
+- `requirements.txt` — dependências com as versões fixadas
+- `.streamlit/config.toml` — tema visual da aplicação
+- `exemplos/` — uma imagem de teste por classe, escolhidas manualmente pela nitidez da ação, sem consultar as previsões do modelo
 
 ## Executar localmente
     pip install -r requirements.txt
