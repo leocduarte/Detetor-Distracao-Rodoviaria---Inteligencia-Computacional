@@ -1,4 +1,4 @@
-# Detetor Distração Rodoviária - Inteligência Computacional 2026/27 (ISEC)
+# Detetor Distração Rodoviária - Inteligência Computacional 2026/27 
 
 Trabalho prático da Meta III: classificação de imagens de condutores com transfer learning.
 
