@@ -130,7 +130,7 @@ with st.sidebar:
     st.markdown("### ❓ Estado *Incerto*")
     st.write(f"Se a confiança na categoria escolhida ficar abaixo de {LIMIAR:.0%}, a app não "
              "dá uma resposta firme.")
-    st.markdown("[📂 Código no GitHub](https://github.com/leocduarte/detetor-distracao-rodoviaria)")
+    st.markdown("[📂 Código no GitHub](https://github.com/leocduarte/Detetor-Distracao-Rodoviaria---Inteligencia-Computacional)")
 
 
 # ---------------------------------------------------------------- cabeçalho
